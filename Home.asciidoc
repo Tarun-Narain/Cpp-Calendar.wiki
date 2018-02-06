@@ -1,0 +1,2 @@
+Welcome to the C-Calendar wiki!
+The program is made in C-plus-plus, it display a calendar of months from year 1600 to 2023, IT USES Zellar's Algorithm to find out Day of Week. It is My first repository.
